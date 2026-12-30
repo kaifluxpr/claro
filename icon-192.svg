@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bgGrad192" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565c0" />
+      <stop offset="100%" stop-color="#06285a" />
+    </linearGradient>
+    <linearGradient id="badgeGrad192" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e88e5" />
+      <stop offset="100%" stop-color="#0d47a1" />
+    </linearGradient>
+  </defs>
+
+  <rect width="192" height="192" rx="40" fill="url(#bgGrad192)" />
+
+  <circle cx="96" cy="78" r="44" fill="url(#badgeGrad192)" stroke="#42a5f5" stroke-width="2" />
+
+  <path d="M74 62 H102 C108 62 112 66 112 72 V86 C112 92 108 96 102 96 H84 L73 105 V95 C70 93 68 90 68 86 V72 C68 66 71 62 74 62 Z" fill="#ffffff" />
+
+  <path d="M108 50 L122 55 V67 C122 75 116 81 108 84 C100 81 94 75 94 67 V55 Z" fill="#0d47a1" stroke="#ffffff" stroke-width="3" />
+  <circle cx="108" cy="65" r="2.5" fill="#ffffff" />
+  <rect x="106.5" y="69" width="3" height="6" rx="1.5" fill="#ffffff" />
+
+  <text x="96" y="156" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold">Claro.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGrad512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565c0" />
+      <stop offset="100%" stop-color="#06285a" />
+    </linearGradient>
+    <linearGradient id="badgeGrad512" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e88e5" />
+      <stop offset="100%" stop-color="#0d47a1" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="106" fill="url(#bgGrad512)" />
+
+  <circle cx="256" cy="208" r="118" fill="url(#badgeGrad512)" stroke="#42a5f5" stroke-width="5" />
+
+  <path d="M196 164 H272 C288 164 298 174 298 190 V228 C298 244 288 254 272 254 H222 L194 278 V252 C186 247 182 238 182 228 V190 C182 174 188 164 196 164 Z" fill="#ffffff" />
+
+  <path d="M288 132 L326 146 V178 C326 200 310 216 288 224 C266 216 250 200 250 178 V146 Z" fill="#0d47a1" stroke="#ffffff" stroke-width="8" />
+  <circle cx="288" cy="172" r="6.5" fill="#ffffff" />
+  <rect x="284" y="183" width="8" height="16" rx="4" fill="#ffffff" />
+
+  <text x="256" y="416" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="bold">Claro.</text>
+</svg>

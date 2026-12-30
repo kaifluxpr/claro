@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b57d0">
+  <title>Claro. - Explicador e Detetor de Burlas</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Claro.</h1>
+    <p class="subtitle">
+      Cola aqui uma mensagem suspeita ou um texto difícil para perceberes o que quer dizer.
+    </p>
+
+    <label for="mensagem">Texto ou mensagem:</label>
+    <textarea
+      id="mensagem"
+      rows="6"
+      placeholder="Exemplo: A sua encomenda ficou retida. Clique aqui: http://bit.ly/123..."
+    ></textarea>
+
+    <div class="acoes-rapidas">
+      <button id="btn-colar" type="button" class="btn-secundario">Colar</button>
+      <button id="btn-limpar" type="button" class="btn-secundario">Limpar</button>
+    </div>
+
+    <div class="acoes-principais">
+      <button id="btn-analisar" type="button">Analisar se é burla</button>
+      <button id="btn-explicar" type="button" class="btn-verde">Explicar de forma simples</button>
+    </div>
+
+    <section id="resultado" class="resultado" aria-live="polite">
+      <p>O resultado vai aparecer aqui.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch((erro) => {
+          console.log("Falha ao registar Service Worker:", erro);
+        });
+      });
+    }
+  </script>
+</body>
+</html>
